@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Glob matcher and ReDoS-hardened rewrite of picomatch — zero-RegExp engine, step-budgeted, 100 % fixture-compatible",
+  "license": "MIT",
   "scripts": {
     "test": "bun test ./test",
     "typecheck": "tsc --noEmit"
